@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\inbangdiem1sv.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\inbangdiem1sv.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\xembangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\xembangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\inbangdangky.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\inbangdangky.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\xembangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\xembangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\xemhocphisv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\xemhocphisv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\xemdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\xemdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\giangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\giangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\xemdanhsachsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\xemdanhsachsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\inhocphisv.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\inhocphisv.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\indanhsachsinhvien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\indanhsachsinhvien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\xemdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\xemdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\dangkymonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\dangkymonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\dangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|d:\\download\\\u0111\u1ED3 \u00E1n ltud_finish\\qlsv\\timkiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FDB5C8-1547-4AFD-99A8-78F48CBA8E9A}|QLSV\\QLSV.csproj|solutionrelative:qlsv\\timkiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XemBangDiem.cs",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemBangDiem.cs",
+              "RelativeDocumentMoniker": "QLSV\\XemBangDiem.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemBangDiem.cs",
+              "RelativeToolTip": "QLSV\\XemBangDiem.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAB4AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T09:03:01.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "XemDanhSachSinhVien.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemDanhSachSinhVien.cs",
+              "RelativeDocumentMoniker": "QLSV\\XemDanhSachSinhVien.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemDanhSachSinhVien.cs [Design]",
+              "RelativeToolTip": "QLSV\\XemDanhSachSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T08:23:19.97Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InBangDiem1SV.rpt",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InBangDiem1SV.rpt",
+              "RelativeDocumentMoniker": "QLSV\\InBangDiem1SV.rpt",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InBangDiem1SV.rpt",
+              "RelativeToolTip": "QLSV\\InBangDiem1SV.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-12-13T08:02:16.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InHocPhiSV.rpt",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InHocPhiSV.rpt",
+              "RelativeDocumentMoniker": "QLSV\\InHocPhiSV.rpt",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InHocPhiSV.rpt",
+              "RelativeToolTip": "QLSV\\InHocPhiSV.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-12-13T07:43:13.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InDanhSachSinhVien.rpt",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InDanhSachSinhVien.rpt",
+              "RelativeDocumentMoniker": "QLSV\\InDanhSachSinhVien.rpt",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InDanhSachSinhVien.rpt",
+              "RelativeToolTip": "QLSV\\InDanhSachSinhVien.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-12-13T07:41:34.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InBangDangKy.rpt",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InBangDangKy.rpt",
+              "RelativeDocumentMoniker": "QLSV\\InBangDangKy.rpt",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\InBangDangKy.rpt",
+              "RelativeToolTip": "QLSV\\InBangDangKy.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-12-13T07:33:11.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "XemDangKy.cs",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemDangKy.cs",
+              "RelativeDocumentMoniker": "QLSV\\XemDangKy.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemDangKy.cs",
+              "RelativeToolTip": "QLSV\\XemDangKy.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAnwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T07:32:16.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\Main.cs",
+              "RelativeDocumentMoniker": "QLSV\\Main.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\Main.cs",
+              "RelativeToolTip": "QLSV\\Main.cs",
+              "ViewState": "AQIAAG0AAAAAAAAAAAAAAHwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T07:09:13.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "XemHocPhiSV.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemHocPhiSV.cs",
+              "RelativeDocumentMoniker": "QLSV\\XemHocPhiSV.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemHocPhiSV.cs [Design]",
+              "RelativeToolTip": "QLSV\\XemHocPhiSV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T08:23:23.897Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DangKy.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\DangKy.cs",
+              "RelativeDocumentMoniker": "QLSV\\DangKy.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\DangKy.cs [Design]",
+              "RelativeToolTip": "QLSV\\DangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T06:39:54.393Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MonHoc.cs",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\MonHoc.cs",
+              "RelativeDocumentMoniker": "QLSV\\MonHoc.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\MonHoc.cs",
+              "RelativeToolTip": "QLSV\\MonHoc.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAAAC4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T06:39:46.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MonHoc.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\MonHoc.cs",
+              "RelativeDocumentMoniker": "QLSV\\MonHoc.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\MonHoc.cs [Design]",
+              "RelativeToolTip": "QLSV\\MonHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T06:39:44.515Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "XemBangDiem.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemBangDiem.cs",
+              "RelativeDocumentMoniker": "QLSV\\XemBangDiem.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemBangDiem.cs [Design]",
+              "RelativeToolTip": "QLSV\\XemBangDiem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T09:00:47.497Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DangKyMonHoc.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\DangKyMonHoc.cs",
+              "RelativeDocumentMoniker": "QLSV\\DangKyMonHoc.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\DangKyMonHoc.cs [Design]",
+              "RelativeToolTip": "QLSV\\DangKyMonHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T06:36:28.404Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "XemDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemDangKy.cs",
+              "RelativeDocumentMoniker": "QLSV\\XemDangKy.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\XemDangKy.cs [Design]",
+              "RelativeToolTip": "QLSV\\XemDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T08:38:02.969Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GiangVien.cs",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\GiangVien.cs",
+              "RelativeDocumentMoniker": "QLSV\\GiangVien.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\GiangVien.cs",
+              "RelativeToolTip": "QLSV\\GiangVien.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAB0AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T06:30:35.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TimKiem.cs",
+              "DocumentMoniker": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\TimKiem.cs",
+              "RelativeDocumentMoniker": "QLSV\\TimKiem.cs",
+              "ToolTip": "D:\\Download\\\u0110\u1ED3 \u00E1n LTUD_Finish\\QLSV\\TimKiem.cs",
+              "RelativeToolTip": "QLSV\\TimKiem.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAEgAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T06:27:41.118Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
